@@ -24,3 +24,6 @@
 !.vscode_global/
 # .vscode_global/sync_logs/*.log
 **.log
+.bash_logout
+.bashrc
+.profile
